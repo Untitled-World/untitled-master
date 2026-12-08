@@ -1,6 +1,6 @@
 {
- "dataVersion": "7.1.0.103",
- "assetVersion": "7.1.0.100",
+ "dataVersion": "7.1.0.110",
+ "assetVersion": "7.1.0.110",
  "publishedTables": [
   "actionSetLotteryConditions",
   "actionSets",
