@@ -1,6 +1,6 @@
 {
- "dataVersion": "7.1.0.110",
- "assetVersion": "7.1.0.110",
+ "dataVersion": "7.2.0.11",
+ "assetVersion": "7.2.0.10",
  "publishedTables": [
   "actionSetLotteryConditions",
   "actionSets",
@@ -50,6 +50,9 @@
   "cardEpisodes",
   "cardExchangeResources",
   "cardExtras",
+  "cardMemorializationCosts",
+  "cardMemorializationMissions",
+  "cardMemorializations",
   "cardMysekaiCanvasBonuses",
   "cardRarities",
   "cardSkillCosts",
@@ -153,6 +156,7 @@
   "gachaTickets",
   "gachas",
   "gameCharacterUnit3dMotions",
+  "gameCharacterUnitGroups",
   "gameCharacterUnits",
   "gameCharacters",
   "giftGachaExchanges",
@@ -352,6 +356,8 @@
   "paidVirtualLiveShopItemGroups",
   "paidVirtualLiveShopItems",
   "paidVirtualLives",
+  "pairHonors",
+  "pairStoryEpisodes",
   "panelMissionCampaigns",
   "penlightColors",
   "penlightUnits",
@@ -416,9 +422,10 @@
   "worldBloomChapterRankingRewardRanges",
   "worldBloomCostume2ds",
   "worldBloomDifferentAttributeBonuses",
+  "worldBloomPairPointRewards",
   "worldBloomSupportDeckBonuses",
   "worldBloomSupportDeckUnitEventLimitedBonuses",
   "worldBlooms"
  ],
- "publishedTableCount": 417
+ "publishedTableCount": 424
 }
