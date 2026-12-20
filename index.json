@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "name": "untitled-master",
   "kind": "master",
-  "assetVersion": "7.2.0.20",
-  "dataVersion": "7.2.0.22",
-  "updatedAt": "2026-12-18T02:53:01.658785+00:00",
+  "assetVersion": "7.2.0.30",
+  "dataVersion": "7.2.0.30",
+  "updatedAt": "2026-12-20T13:11:29.811342+00:00",
   "bundleCount": 0,
   "fileCount": 435,
-  "totalBytes": 360014147,
+  "totalBytes": 360732539,
   "files": [
     {
       "path": "actionSetLotteryConditions.json",
@@ -31,8 +31,8 @@
     },
     {
       "path": "appeals.json",
-      "sha256": "73b1b1f2497b4b369f037f0c546a01b7a9f8ca290c1b8c09a9149306625ec030",
-      "size": 107128
+      "sha256": "833084b27769bde4a1b49a30424b099073d7d3240596a40535914b0f0a4ef11a",
+      "size": 109592
     },
     {
       "path": "areaDecorations.json",
@@ -146,38 +146,38 @@
     },
     {
       "path": "birthdayParties.json",
-      "sha256": "46418a3a3a7d9ce6f226f6f0937a4bac28ee9a75c2ff5a3ab602821843c64254",
-      "size": 11361
+      "sha256": "cba93355636c15728991ee27712711f404c295ee73a9274e903ed13440b522ce",
+      "size": 12093
     },
     {
       "path": "birthdayPartyDeliveryPointBonuses.json",
-      "sha256": "4295ff9b51671880ad5fc26f8fbf45a1b8d53c5011685309116c2e5872cd643e",
-      "size": 13517
+      "sha256": "1fd2fb30f6c414183aae5fc1f2bcb28b363f0c2fa605652710596f3f422f2d65",
+      "size": 14543
     },
     {
       "path": "birthdayPartyDeliveryRewards.json",
-      "sha256": "f33716ee71bed8f36e9f2aaa8ddf9162946237f8b4109c758db46725e10873e6",
-      "size": 2744
+      "sha256": "ed3d1ed4a797762b0ef0fd0acaa82444b0f860e1970c705814e64148c4078dc7",
+      "size": 2922
     },
     {
       "path": "birthdayPartyDeliveryTotalRewards.json",
-      "sha256": "83e2a9b2e181c41c8df8d786dfe2839ca811aee12742887c7406d021f3f7acad",
-      "size": 142539
+      "sha256": "767d59c9ef06c528fa906aeb130375877724d67283d8a4ca940e7e53b35d50a9",
+      "size": 151833
     },
     {
       "path": "birthdayPartyMysekaiFixtures.json",
-      "sha256": "f01766ca970a4991ae3e7f1708768f63a87da04f66b40cfc24ac8162a517fc12",
-      "size": 14290
+      "sha256": "0fd86bb9d245d749b106590b9266445eb4e12dfaa9dfdc0010c741f0ddeed450",
+      "size": 15230
     },
     {
       "path": "birthdayPartyMysekaiSiteHarvestFixtureRepeatRefreshes.json",
-      "sha256": "f33716ee71bed8f36e9f2aaa8ddf9162946237f8b4109c758db46725e10873e6",
-      "size": 2744
+      "sha256": "ed3d1ed4a797762b0ef0fd0acaa82444b0f860e1970c705814e64148c4078dc7",
+      "size": 2922
     },
     {
       "path": "birthdayPartyScenarios.json",
-      "sha256": "daf400374542f17e1d3db90b5b657aafe49c5562a2d421518a6aa1e448abc239",
-      "size": 10290
+      "sha256": "d97d4bc9142c89add9576000fd583f14301e44a95bc469cac39340140add4342",
+      "size": 10956
     },
     {
       "path": "bonds.json",
@@ -211,8 +211,8 @@
     },
     {
       "path": "boostItems.json",
-      "sha256": "cef9fcfaac4aa74c7890f3092ca217ebb67fc4032e99fa53090cbfa0dde499b8",
-      "size": 7124
+      "sha256": "7c27951917e79cc72acc9e30f4a4edae6fc9e0cb872c073248cbed88b1ec581a",
+      "size": 7341
     },
     {
       "path": "boostPresentCosts.json",
@@ -236,8 +236,8 @@
     },
     {
       "path": "cardEpisodes.json",
-      "sha256": "df925fa169bec7262f3e87078e6714b85fcc3210ac8f166eec12c28c610983fb",
-      "size": 1695267
+      "sha256": "1e0648675590278d68f3fc3bbbd03aecc2364ad915706fef95eb2c2247fea3e1",
+      "size": 1697730
     },
     {
       "path": "cardExchangeResources.json",
@@ -291,8 +291,8 @@
     },
     {
       "path": "cards.json",
-      "sha256": "a336b484ded79187c0cc326ca02bbf5de0156bb072c7bc98126e65051310e3d0",
-      "size": 36151074
+      "sha256": "0d5c5c54943080e3b86f5e0764aab8bf7aa29e6e1ee285d07f78e26eb8fd17d9",
+      "size": 36206951
     },
     {
       "path": "challengeLiveCharacters.json",
@@ -336,8 +336,8 @@
     },
     {
       "path": "character3ds.json",
-      "sha256": "ae0a08caab64d56f5fa3ead42b6eb736512b2c83f6ef3718c307b0f248c57e76",
-      "size": 663234
+      "sha256": "3a5fa5dd46b4227da7387827a49b4dd6d87ed20d5b0a95748bd22d19fa93d3fe",
+      "size": 667655
     },
     {
       "path": "characterArchiveMysekaiCharacterTalkGroupTags.json",
@@ -346,8 +346,8 @@
     },
     {
       "path": "characterArchiveMysekaiCharacterTalkGroups.json",
-      "sha256": "45b57cbf84631b9ebb584b75228e3d223a868b69baf08de6ff4eb15178035db4",
-      "size": 580575
+      "sha256": "af02569e1618fa90d8a763ed781a0b814d61da1a2cd295aac6706c5a52d6ec80",
+      "size": 580737
     },
     {
       "path": "characterArchiveVoiceTags.json",
@@ -356,8 +356,8 @@
     },
     {
       "path": "characterArchiveVoices.json",
-      "sha256": "1ee87e97d5937ffb6a2f8e9a667e01c05dfd8a4c05e3399b07745548f14483fa",
-      "size": 3917155
+      "sha256": "61a6ac18e216fafdec6ef16473d15142a848b4c143653e1cde6acde6f74a153c",
+      "size": 3941941
     },
     {
       "path": "characterCostumes.json",
@@ -601,13 +601,13 @@
     },
     {
       "path": "episodeBackgroundMusics.json",
-      "sha256": "a232514b2ad0c59efc76e5b52b97adaf25b6dcbd8956c9da47cf93dfcb55638b",
-      "size": 15381
+      "sha256": "503e67e44cc0c2bff535d01c1846938b04935c381ff153dcb3d7b738d8a52c9f",
+      "size": 15591
     },
     {
       "path": "episodeCharacters.json",
-      "sha256": "24421eaaa1221c0464e6ab88dec2ca63b22a7456bd54223b6b2b76e3840d0841",
-      "size": 1293028
+      "sha256": "5f98bb94eacdd4b930375afcf672087dbb4fa62cb75c94fd65b4f32c4a4a32a6",
+      "size": 1302544
     },
     {
       "path": "episodeMusicVideoCostumes.json",
@@ -636,13 +636,13 @@
     },
     {
       "path": "eventDeckBonuses.json",
-      "sha256": "9116b2ca67194375b28be5a1e66331f1d5fd1e4181bd9e94179c1ed557617e75",
-      "size": 407622
+      "sha256": "045510fb48b943c109919b31a90a484a4ef67ac41c4b6a8cbd79d4e7db58490a",
+      "size": 410552
     },
     {
       "path": "eventExchangeSummaries.json",
-      "sha256": "aaff0dcd17480517ed79610c66559476f39dd6615005e8fe057c9c883629adaa",
-      "size": 1872219
+      "sha256": "d4c9593fdc24382e0b853310722d28fd99db119e60352059cb34fd69ed70e915",
+      "size": 1881945
     },
     {
       "path": "eventHonorBonuses.json",
@@ -651,8 +651,8 @@
     },
     {
       "path": "eventItems.json",
-      "sha256": "0d3afe8ba9ede5aa9859f16f011d5f4388e7322a697c5416a29eb60085f08e9e",
-      "size": 62424
+      "sha256": "4c4d74f1b735747967994a44adc1df5975c2e6fed427a83fe03ae14186c4472b",
+      "size": 62633
     },
     {
       "path": "eventMissionSelectableRewards.json",
@@ -661,8 +661,8 @@
     },
     {
       "path": "eventMissions.json",
-      "sha256": "da97b115ddd109d4664cfbb81917d1214d8a0f3704486cd950199c7e6a339514",
-      "size": 502823
+      "sha256": "15a6432bf83e916fd624b573a914e53790ea71c67167b9d3ac3e16742942da1a",
+      "size": 506194
     },
     {
       "path": "eventMusics.json",
@@ -691,13 +691,13 @@
     },
     {
       "path": "eventStories.json",
-      "sha256": "ae99d5f0eb68517ed8d57fe62a9241dbe41d58ad8617fa30e63ee9876da8f82e",
-      "size": 851234
+      "sha256": "c93d9454954b084e13fa0929ec93ee1b19c7793146c78a81b3d346a37494fdce",
+      "size": 860251
     },
     {
       "path": "eventStoryUnits.json",
-      "sha256": "1b9b8b479f687b7b2ab244fc44c727030c4822ca09c02060682a288514c3ff09",
-      "size": 56806
+      "sha256": "0bc8a49f7aeb5c7190b07e2fb0dd08a0cf71dc06d7144cf2289c7d9762433fb0",
+      "size": 56937
     },
     {
       "path": "eventTotalPowerLimits.json",
@@ -706,8 +706,8 @@
     },
     {
       "path": "events.json",
-      "sha256": "1c7f7e073123e66b66d47b1f5fabc6c684c97256d7de0cd0f14e3790e86111e6",
-      "size": 3008496
+      "sha256": "96974fec1aa30c6886186f653cfd956d20594572da640ebf6b98defcc93a77e7",
+      "size": 3022114
     },
     {
       "path": "facilities.json",
@@ -716,8 +716,8 @@
     },
     {
       "path": "friendInvitationCampaigns.json",
-      "sha256": "6aab4c383992f680d318eeb0b3cc87905650c86eb0c64c3eece74f6169aa684c",
-      "size": 49935
+      "sha256": "3af768876a112cdb1a129d16ecfa406a7799438e5f211a4eed9415f3d61e5b13",
+      "size": 55771
     },
     {
       "path": "gachaBonusItemReceivableRewards.json",
@@ -741,38 +741,38 @@
     },
     {
       "path": "gachaCeilExchangeSummaries.json",
-      "sha256": "71a1185c86947def08e16bfa285d483090e12528fcd9e2e142e8c9f912901cc2",
-      "size": 1949099
+      "sha256": "9e3f84388fed015d2302525d90071f7ff923269984803c739d5f81769998cd2c",
+      "size": 2020119
     },
     {
       "path": "gachaCeilItems.json",
-      "sha256": "774465f8c2abcdb7b3f09be13ac4f85a233127eaea900e572d414573b13e3abf",
-      "size": 110553
+      "sha256": "9113786ed64a4bcb350ae3838ad7ceda6eaec4c615d1873870e14a301fe6bde1",
+      "size": 111476
     },
     {
       "path": "gachaExtras.json",
-      "sha256": "9eb253c480c4624e46387445d2ffc5b880e71faaefb3faf269c3f52033a2beba",
-      "size": 8821
+      "sha256": "6534a363dbc74306a734b9e8661d2dadb625a2d3dbadbfad5af37220e6b0b31c",
+      "size": 8915
     },
     {
       "path": "gachaFreebieGroups.json",
-      "sha256": "0d03a095ed988c5e2a76a81e8111b2265e1ecca16f5fa3a1d74cccb480b9e2be",
-      "size": 17935
+      "sha256": "46d693b5891a47eea5801d870b0b8b35bdff9ffae1179df0867917c2c4203022",
+      "size": 18994
     },
     {
       "path": "gachaTabs.json",
-      "sha256": "9f1a7e06f04d3227bf4ebee69a7aedd3ddac2d8094a585ba14c830bbbe00007e",
-      "size": 22146
+      "sha256": "88d6411e385a11308ea5214b7475852a085291b279d64c2d9917b9ef9a6275b5",
+      "size": 22412
     },
     {
       "path": "gachaTickets.json",
-      "sha256": "3bd8878c58e39baf1422680ad7f2422641074ef92072dcd88e2e93d9c27b733c",
-      "size": 7673
+      "sha256": "7af937244e8272327a4a3a776682cef430d805cbaff37cb532a883bd1b16bf08",
+      "size": 8054
     },
     {
       "path": "gachas.json",
-      "sha256": "4500fc433b88317e8acd00a9c9f2719ee50facd759006d5da50902db638bf0b3",
-      "size": 52229692
+      "sha256": "baa2187bf768693a2820eba703234cb44650572ad3a9ed9d848910bbfd894c49",
+      "size": 52391987
     },
     {
       "path": "gameCharacterUnit3dMotions.json",
@@ -816,8 +816,8 @@
     },
     {
       "path": "honorGroups.json",
-      "sha256": "740551cefa5d51c22aec32323739f9d69e4c3e2987982cef8ab72f878e8154dd",
-      "size": 163641
+      "sha256": "a65951f16f1160355e242367241e132a700f81ad9d69b79ffd8499fb3ab48896",
+      "size": 165358
     },
     {
       "path": "honorMissionTypeOrders.json",
@@ -836,8 +836,8 @@
     },
     {
       "path": "honors.json",
-      "sha256": "dfdfca6c63e4cf319574479d1ea637c961ff9d67cc8a2aeb4064446be62798ee",
-      "size": 3803833
+      "sha256": "45e167f74117b2ba583d0b10221e6dd1a53e5618db94cfa330a2e316d5676e30",
+      "size": 3823350
     },
     {
       "path": "ingameCombos.json",
@@ -891,8 +891,8 @@
     },
     {
       "path": "limitedLoginBonuses.json",
-      "sha256": "3525c4b2e1a9d0e82de70c62f25f5560361b1aa8a75cb7a57e7cbbdfd4b49670",
-      "size": 130153
+      "sha256": "fc89fb5eaea8f4d3ed1781dd77d458100b23d0d851d76c50f5f690752418d56a",
+      "size": 132706
     },
     {
       "path": "limitedTimeMusics.json",
@@ -956,8 +956,8 @@
     },
     {
       "path": "materialAutoExchangeMusicVocals.json",
-      "sha256": "8f4204f7d75c38c318651b0d6d0f51df79362ca5698489c95a847d1419ecfff3",
-      "size": 5194
+      "sha256": "9754729271a8b00886a114af99b7a050048f317edc5db6740a57a9c3a261560e",
+      "size": 6622
     },
     {
       "path": "materialExchangeSummaries.json",
@@ -971,8 +971,8 @@
     },
     {
       "path": "materials.json",
-      "sha256": "17d19de01210518baf055568a672b235357ec8a9908ba25021405376afb2f0ac",
-      "size": 91913
+      "sha256": "66a4da210e769ec5393a07fe72ac35b5cbdcab6e9ea5c68654caee59a709f5b4",
+      "size": 92575
     },
     {
       "path": "multiLiveLobbies.json",
@@ -986,8 +986,8 @@
     },
     {
       "path": "musicArtists.json",
-      "sha256": "4f10c4a28b3dc767a48586f613619daa80d2cd21859d3f197dc6ec3108d85773",
-      "size": 33217
+      "sha256": "148ab61ece384c1fd3064f9da57034174e203eba9e55f8920a3c4aaabdc63135",
+      "size": 33406
     },
     {
       "path": "musicAssetVariants.json",
@@ -996,8 +996,8 @@
     },
     {
       "path": "musicCategories.json",
-      "sha256": "abcbb1070004f7a2e3df089c61cf529a15e42fa20700f6fb076ed4e66805ee36",
-      "size": 69614
+      "sha256": "7ba496eae0ba3b713b210f0714ee5072b4a86845a1f20356b5d98533cfb8d659",
+      "size": 69691
     },
     {
       "path": "musicCollaborations.json",
@@ -1011,8 +1011,8 @@
     },
     {
       "path": "musicDifficulties.json",
-      "sha256": "405133b2432e4191e5929c4d05884999b9d48e43c694696c23bb18ce54421b52",
-      "size": 561997
+      "sha256": "b1ddbb27fd0bc331779d4093cf3bda061fd6a14a6105925386add4f52e502b1b",
+      "size": 562871
     },
     {
       "path": "musicNewlyWrittenInstrumentals.json",
@@ -1021,8 +1021,8 @@
     },
     {
       "path": "musicOriginals.json",
-      "sha256": "11b96f9baaa264014549608afedff88357902a7258bcdc5905f488533aff8ba3",
-      "size": 53013
+      "sha256": "5d9f57f1ab6a7937ffb9ff6f046ef3562f7adcf62aae93dc3b16c213251cf331",
+      "size": 53120
     },
     {
       "path": "musicSoundTrackCategories.json",
@@ -1036,8 +1036,8 @@
     },
     {
       "path": "musicTags.json",
-      "sha256": "35b62014256e7eb10d8139afc7a7968581cd6acf49b1d8ef49544bcdbe3d8788",
-      "size": 146164
+      "sha256": "d7635d210fd2f38c14ebe37a3cb1d8f5695ee7a04c011742e43c23d3ac761403",
+      "size": 146331
     },
     {
       "path": "musicVideoCharacters.json",
@@ -1046,13 +1046,13 @@
     },
     {
       "path": "musicVocals.json",
-      "sha256": "9ccf34d6daa54675175a4c811080eaa3e0f92635ff65b9b0b8ed7b3babcd445e",
-      "size": 1229206
+      "sha256": "60e4d104498337a2d7aed9b2918935fdfe7d8f9411e4851dfcb72d6671b955a6",
+      "size": 1241408
     },
     {
       "path": "musics.json",
-      "sha256": "8d3efca9f0ca2f8964924bd4548c76c5a2051f7e3e17d99c1bc5351fd253ee99",
-      "size": 518290
+      "sha256": "2ffb85455d246f52f249eecd68d5626cefa54ebc391657b47432ad3a7d630fff",
+      "size": 518981
     },
     {
       "path": "mysekaiBlueprintMysekaiCanvasRelations.json",
@@ -1061,8 +1061,8 @@
     },
     {
       "path": "mysekaiBlueprintMysekaiMaterialCosts.json",
-      "sha256": "8d811ac77e4a90b460a078604cfb60c316e97b1548efbe09304d92bdead658ea",
-      "size": 571536
+      "sha256": "0c55134e3b94b2d0b8f36286bb5644e29e7e518128c38117531fb8b392c1b647",
+      "size": 572736
     },
     {
       "path": "mysekaiBlueprintShops.json",
@@ -1071,18 +1071,18 @@
     },
     {
       "path": "mysekaiBlueprintTermMysekaiMaterialCosts.json",
-      "sha256": "4a7c82401ca6503ab2f12cd4204a0d17e52ebadc6c410754080306a6f0a4bdf9",
-      "size": 2694
+      "sha256": "fbdfa068d1c2140cddec57f9033e91843daf88aea51965b7cfce7fe012c5c2da",
+      "size": 3774
     },
     {
       "path": "mysekaiBlueprintTerms.json",
-      "sha256": "de4ed62c0416a6da9c63527cc20be617b4e800658574c57a98975589d2266f9e",
-      "size": 32225
+      "sha256": "8f11e453dc467e4656a147793a6dfdda2c533e3881a631de8198dc1939051802",
+      "size": 36265
     },
     {
       "path": "mysekaiBlueprints.json",
-      "sha256": "6354373952510bab859bb864466488e4ad928521845225195a3d1bbe258752ac",
-      "size": 349816
+      "sha256": "d59c6b2d58bab443dbfa553c7213b5d662a02c937f17e7eaa6c37d66fb7fdf9f",
+      "size": 351806
     },
     {
       "path": "mysekaiCharacterTalkActionPoints.json",
@@ -1091,13 +1091,13 @@
     },
     {
       "path": "mysekaiCharacterTalkConditionGroups.json",
-      "sha256": "4214a6b39dfabfa51e0b0c5a092bf80684dc95f192569e0a2befbf7c4e743268",
-      "size": 106508
+      "sha256": "44aef04acc587cb44990290982ec38b70d5827c90df4c5412562c4457195b935",
+      "size": 107468
     },
     {
       "path": "mysekaiCharacterTalkConditions.json",
-      "sha256": "ad72f723012a656159418542e5c2bd8d1337490f27b20fac07fa261ad12cc275",
-      "size": 156367
+      "sha256": "b0bc99622ee8b16a33a1f657ed3925ce2d87ac6341e30b0d867613abd6dac518",
+      "size": 157777
     },
     {
       "path": "mysekaiCharacterTalkFixtureCommonMysekaiFixtureGroups.json",
@@ -1136,8 +1136,8 @@
     },
     {
       "path": "mysekaiCharacterTalkPreActions.json",
-      "sha256": "a7d68f15e808cc0d2215f04020676d772c6b055a2f54dc0ceacd62ca48467aad",
-      "size": 883306
+      "sha256": "12f51f14a7d10272517d5c13cc3b54867ba72891a05de4a96fe0c40fd067c8af",
+      "size": 883510
     },
     {
       "path": "mysekaiCharacterTalkSoloActions.json",
@@ -1186,13 +1186,13 @@
     },
     {
       "path": "mysekaiCharacterTalkTweets.json",
-      "sha256": "32061574b44f7c861e5fd2f3f26b9a212d20ae7722e8fa3f1c730dc165ba5488",
-      "size": 1659827
+      "sha256": "6bda4379c4c417b567ca02d2e43e84fffd4a0d54b19c4fc3713b9dc68e0fb684",
+      "size": 1660262
     },
     {
       "path": "mysekaiCharacterTalks.json",
-      "sha256": "0f4130d164eac766d5ce3ad1757be0561d8f117e93c548d0a062fd9f54747947",
-      "size": 2854815
+      "sha256": "cf741d2b8b6adbfb161947a2fbe3a5ab267b9658327080be387c39da61715a5d",
+      "size": 2855563
     },
     {
       "path": "mysekaiColorfulPass.json",
@@ -1246,8 +1246,8 @@
     },
     {
       "path": "mysekaiCutScenes.json",
-      "sha256": "afbc9ca62afe864aa9db780e916a699306bc356f9d1dc3925194b6ba5a96e486",
-      "size": 19503
+      "sha256": "2a28b5b052aca46cab01ad6b2cb2c231a57f21b9f1aa2fa4958668a946c91483",
+      "size": 19845
     },
     {
       "path": "mysekaiFixtureCharacter2ds.json",
@@ -1256,8 +1256,8 @@
     },
     {
       "path": "mysekaiFixtureDisassembleResources.json",
-      "sha256": "0f65adf97ee68447b50ff119f61766f675d44fecd0b5a7ea418e36ee5f536d24",
-      "size": 11700
+      "sha256": "43fee4f484712ce9c6d235a05808bce1d1a4ef82e22b8d316a5e645fb1645ac7",
+      "size": 12470
     },
     {
       "path": "mysekaiFixtureFootsteps.json",
@@ -1341,13 +1341,13 @@
     },
     {
       "path": "mysekaiFixtureTags.json",
-      "sha256": "5dd3c376783ac36288898d2bbf81df12dc67f6d010ccf6e04a4d3717768abc39",
-      "size": 368079
+      "sha256": "a3bbd948a2de772c41cdbfdc13e994f8bbded9fd75ef3a38f84e8927dc64a346",
+      "size": 370527
     },
     {
       "path": "mysekaiFixtures.json",
-      "sha256": "435e0c0f0c48c20979ab187855893fdb469c7e1339128c3cd3667b67afb78f54",
-      "size": 1998396
+      "sha256": "8ae3f2214f03ba4d1885381dfa5daf66b7dd2a1fb1c64662beb895c44e0766c4",
+      "size": 2009308
     },
     {
       "path": "mysekaiGameCharacterUnitGroups.json",
@@ -1411,8 +1411,8 @@
     },
     {
       "path": "mysekaiHousingCompetitions.json",
-      "sha256": "06b01332f655838701a6cb365268136600a212eddc16de771b47a1188c239086",
-      "size": 17964
+      "sha256": "cb0407f18a1039b0ee444c1fb50efb5ea9896d8126b179fc047cca02f74ee649",
+      "size": 19337
     },
     {
       "path": "mysekaiHousingExhibitions.json",
@@ -1456,8 +1456,8 @@
     },
     {
       "path": "mysekaiMaterials.json",
-      "sha256": "4ee44e2682532a8dd0cf09455ad51ac4e9cb20352a8638511978f9b8da7cc6fc",
-      "size": 49716
+      "sha256": "a62256ca9a76fd8b8d30e7f8a48dd1677cecc83e63f2d97a5e7d039cae4256cc",
+      "size": 50882
     },
     {
       "path": "mysekaiMissionMysekaiFixtureGroups.json",
@@ -1476,8 +1476,8 @@
     },
     {
       "path": "mysekaiMusicRecords.json",
-      "sha256": "89efaeacaf76daa796511dadb8b6105330e47c1eb6796f8f1002c56756913ceb",
-      "size": 81663
+      "sha256": "599f58349f57d5c07d17f3655d8250d7cc840d9ba1f24fa8ad2c8acd10ef45e6",
+      "size": 81747
     },
     {
       "path": "mysekaiNormalMissionRewardMysekaiRankObtainedExps.json",
@@ -1556,8 +1556,8 @@
     },
     {
       "path": "mysekaiRecycleResources.json",
-      "sha256": "4a9d9c86cdf3f939c62c1660a4cf5dea79acecbad5b6dc3000fbbdcaef9b8fb3",
-      "size": 11763
+      "sha256": "858f9bf086b65ecd7517f47a24239100371efc7f0d5d3b981dee60ace260e951",
+      "size": 11989
     },
     {
       "path": "mysekaiRefreshTimePeriods.json",
@@ -1616,8 +1616,8 @@
     },
     {
       "path": "mysekaiSiteHarvestFixtures.json",
-      "sha256": "eaa4e0e01e39e08ba85b4384966afdf075a479df90ec5a517fc5d8f231caf97e",
-      "size": 18113
+      "sha256": "52cf6d540a966710482cd5daa561d13bbe7345787c972038def1eee663f148dc",
+      "size": 18589
     },
     {
       "path": "mysekaiSiteHarvestUnavailableSpots.json",
@@ -1676,8 +1676,8 @@
     },
     {
       "path": "mysekaiSystemFixtures.json",
-      "sha256": "997b8cb9f19e85cabe15b2ff98274f360d5f79b4db429a01ff920315f6fdd4a0",
-      "size": 10621
+      "sha256": "7700fd4dd840ea4524ea3201bffa17d2cee619bfaf78adc78cd93f5238fea7e2",
+      "size": 10859
     },
     {
       "path": "mysekaiToolTabs.json",
@@ -1791,8 +1791,8 @@
     },
     {
       "path": "panelMissionCampaigns.json",
-      "sha256": "3fbc81a494a6d3b592530846c2c271daabf7912a537c50f96fec7a1ac3ccb4db",
-      "size": 1229866
+      "sha256": "d1c8d78cd9c6e3933169379ea5b1ab87601543a3c9a2c6bbb8cca23be5cd714e",
+      "size": 1236633
     },
     {
       "path": "penlightColors.json",
@@ -1896,13 +1896,13 @@
     },
     {
       "path": "releaseConditions.json",
-      "sha256": "553de972b51613a5ae04a8e2180b85ecd532952bbc5cb764118f5b9abc64c876",
-      "size": 1815078
+      "sha256": "27b95f5a86252137c855a81a5e6fd3f4131e931ac389be6cec656e6f694723b2",
+      "size": 1819519
     },
     {
       "path": "resourceBoxes.json",
-      "sha256": "46c0af2c25a0ba3a04f04e2b461ba529927f99294b47e7ac3fce7a7a75989062",
-      "size": 35997264
+      "sha256": "2bb40d01f9714098362685a81bf7d203ddfa8191b09cc1bb8278705195c77102",
+      "size": 36120392
     },
     {
       "path": "ruleSlides.json",
@@ -2041,8 +2041,8 @@
     },
     {
       "path": "systemLive2ds.json",
-      "sha256": "75cf589458b02ec9205719f6652f57836972c4a864e4043a0cc9652d5ecba7ee",
-      "size": 3286030
+      "sha256": "ac3f4bf8f6bb65d4f80a7bd60e9d6040420468da3da3e0843bcff61df16736bb",
+      "size": 3328526
     },
     {
       "path": "tips.json",
@@ -2051,8 +2051,8 @@
     },
     {
       "path": "topics.json",
-      "sha256": "f557767b7cdb145b5c84408f1086db60a92753712a27ddf7d8074abc1012f845",
-      "size": 498261
+      "sha256": "4e5af13376d9dcda486e528f721429f2128ba7aa5ab2f9fadfe7a4b0eaa5feca",
+      "size": 500693
     },
     {
       "path": "unitAssets.json",
@@ -2076,7 +2076,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "bb6f73ba200c941d632a2136adaca47d684899ed9fa1eb26ccdd53667fa381ea",
+      "sha256": "15da4715dfd4fd6ca9ad3a61ec1732b64bb82401385f94599d0e2d72cabc45a3",
       "size": 11890
     },
     {
@@ -2131,8 +2131,8 @@
     },
     {
       "path": "virtualLives.json",
-      "sha256": "be3380c499bf1b8eae3bc5e902d15f4036cee76444b253dabf4c15b21e9c35c3",
-      "size": 16315734
+      "sha256": "6cd3a7a043b9d3519d0f2add88c694b7390e3d0d05639827e1fede23b4ac8167",
+      "size": 16390117
     },
     {
       "path": "virtualShopItemFirstPurchaseBonuses.json",
@@ -2146,8 +2146,8 @@
     },
     {
       "path": "wordings.json",
-      "sha256": "f9e7a613c76f695cf56d95b3f620c43253c2d63f53923188eed17c961b8d360d",
-      "size": 431552
+      "sha256": "de87b72a535b1b4b5f277a0a09691eaac5dbe6805e1a6f9c9cf7365ee13285dd",
+      "size": 432005
     },
     {
       "path": "worldBloomChapterRankingRewardRanges.json",
